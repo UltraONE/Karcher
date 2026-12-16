@@ -1,0 +1,4 @@
+models/source/*.ply filter=lfs diff=lfs merge=lfs -text
+models/stl/*.stl filter=lfs diff=lfs merge=lfs -text
+outputs/*.ply filter=lfs diff=lfs merge=lfs -text
+work/*.npy filter=lfs diff=lfs merge=lfs -text
