@@ -9,6 +9,7 @@
 3. [Утверждённые критерии приёмки модели ручки](docs/handle-acceptance.md).
 4. [Непринятая measured r2 для сравнения (PLY, gzip)](models/active/WV50_measured_r2_assembly_mm.ply.gz).
 5. [Исходные измерения и фотографии](docs/evidence.md) — для сверки.
+6. [Требования к CAD-модели отдельного адаптера штанги](docs/adapter-requirements.md).
 
 | Каталог | Содержимое |
 | --- | --- |
