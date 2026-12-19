@@ -6,12 +6,12 @@
 
 1. [Актуальные требования и состояние](docs/state.md).
 2. [Очищенная поверхность ручки, размеры и система координат](docs/handle-geometry.md).
-3. [Очищенная модель PLY в сборочной привязке (gzip)](models/active/WV50_outer_handle_nominal_assembly_mm.ply.gz).
+3. [Очищенная модель PLY в сборочной привязке (gzip)](models/active/WV50_clean_handle_assembly_mm.ply.gz).
 4. [Исходные измерения и фотографии](docs/evidence.md) — для сверки, не вместо очищенной базы.
 
 | Каталог | Содержимое |
 | --- | --- |
-| [models/active](models/active) | Очищенная поверхность ручки в сборочных координатах. Git LFS не нужен. |
+| [models/active](models/active) | Очищенный обхват рабочего участка со швом, в сборочных координатах. Git LFS не нужен. |
 | [models/source](models/source) | Три неизменённых исходных PLY; полные данные через Git LFS. |
 | [models/stl](models/stl) | Конвертации исходных сканов без изменения масштаба и геометрии. |
 | [references/photos-jpg](references/photos-jpg) | Фотографии для проверки ориентации и деталей корпуса. |
