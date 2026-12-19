@@ -6,7 +6,7 @@
 
 1. [Актуальные требования и состояние](docs/state.md).
 2. [Очищенная поверхность ручки, размеры и система координат](docs/handle-geometry.md).
-3. [Очищенная модель PLY в сборочной привязке (gzip)](models/active/WV50_clean_handle_assembly_mm.ply.gz).
+3. [Очищенная модель PLY в сборочной привязке (gzip)](models/active/WV50_measured_r2_assembly_mm.ply.gz).
 4. [Исходные измерения и фотографии](docs/evidence.md) — для сверки, не вместо очищенной базы.
 
 | Каталог | Содержимое |
